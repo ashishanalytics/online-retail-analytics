@@ -6,6 +6,12 @@ leading to recurring revenue loss. The goal of this project is to
 understand why customers are leaving and identify high-risk customers
 so that the business can take preventive actions.
 
+
+##Key Business Questions Answered:
+1. Which customers drive 80% of revenue?
+2. When do customers usually stop purchasing?
+3. Which months need aggressive marketing?
+
 ---
 
 ## Dataset
@@ -45,7 +51,7 @@ The dataset contains customer-level information such as:
 ## Key Insights
 - Approximately 52% of customers have churned, indicating a major
   retention problem.
-- The company is losing around $27,000 in monthly revenue due to churn.
+- The company is losing around $53,000 in monthly revenue due to churn.
 - Customers with low product usage and short tenure are more likely
   to churn.
 - Customers who raised more support tickets have a higher churn risk.
@@ -74,3 +80,4 @@ This helped identify customers who need immediate retention efforts.
 ## Outcome
 This analysis provides a data-driven approach to reduce customer churn
 by approximately 15–20% and protect recurring monthly revenue.
+
